@@ -1,0 +1,133 @@
+{
+  "companies": [
+    {
+      "id": "system",
+      "name": "WiTransfer System",
+      "isPrincipal": true,
+      "status": "active"
+    },
+    {
+      "id": "comp-001",
+      "name": "LogiTransp Brasil",
+      "isPrincipal": false,
+      "status": "active"
+    }
+  ],
+  "users": [
+    {
+      "id": "user-001",
+      "name": "Admin Geral",
+      "email": "admin@witransfer.com",
+      "password": "admin",
+      "role": "SUPER_ADMIN",
+      "companyId": "system",
+      "status": "active"
+    }
+  ],
+  "cars": [
+    {
+      "id": "1",
+      "name": "Toyota Corolla",
+      "companyId": "comp-001",
+      "status": "active",
+      "price": 85000,
+      "supplier": "Hertz",
+      "supplierLogo": "https://cdn2.rcstatic.com/images/supplier_logos/hertz_logo_lrg.gif",
+      "type": "medio",
+      "transmission": "automatico",
+      "seats": 5,
+      "availableFor": "both",
+      "locationName": "Luanda",
+      "locationType": "terminal",
+      "hasAC": true,
+      "mileage": "unlimited",
+      "fuelPolicy": "like",
+      "score": 9.2,
+      "deposit": 50000,
+      "luggage": "2 Malas Grandes",
+      "image": "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=600&h=400&fit=crop&q=80",
+      "serviceTypes": [
+        "rental",
+        "transfer"
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "id": "role-001",
+      "name": "Super Admin",
+      "color": "bg-red-500",
+      "description": "Acesso total irrestrito ao sistema.",
+      "permissions": [
+        "all"
+      ],
+      "companyId": "system",
+      "type": "Default"
+    },
+    {
+      "id": "role-driver",
+      "name": "Motorista",
+      "color": "bg-blue-500",
+      "description": "Acesso apenas às suas viagens e status de veículos.",
+      "permissions": [
+        "view_trips",
+        "update_trip_status"
+      ],
+      "companyId": "system",
+      "type": "Default"
+    }
+  ],
+  "extras": [
+    {
+      "id": "driver",
+      "name": "Motorista Profissional",
+      "price": 25000,
+      "companyId": "system",
+      "perDay": true
+    },
+    {
+      "id": "gps",
+      "name": "GPS Navegação",
+      "price": 5000,
+      "companyId": "system",
+      "perDay": false
+    }
+  ],
+  "bookings": [
+    {
+      "id": "BK-7721",
+      "userName": "Carlos Alberto",
+      "userEmail": "carlos@gmail.com",
+      "carId": "1",
+      "carName": "Toyota Corolla",
+      "companyId": "comp-001",
+      "type": "rental",
+      "startDate": "2024-01-15T10:00:00Z",
+      "endDate": "2024-01-20T10:00:00Z",
+      "totalPrice": 425000,
+      "status": "confirmed",
+      "createdAt": "2024-01-10T15:30:00Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "pequeno",
+      "label": "Pequeno (Econômico)",
+      "description": "Carros compactos ideais para cidade.",
+      "companyId": "system"
+    },
+    {
+      "id": "medio",
+      "label": "Médio (Standard)",
+      "description": "Equilíbrio entre conforto e preço.",
+      "companyId": "system"
+    },
+    {
+      "id": "luxo",
+      "label": "Premium / Luxo",
+      "description": "Veículos de alto padrão para executivos.",
+      "companyId": "system"
+    }
+  ],
+  "states": []
+}
